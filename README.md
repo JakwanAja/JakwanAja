@@ -1,7 +1,7 @@
 
 <picture>
 
-<img alt="Muhamad Dzakwan Alfaris | Student at PNM" src="./img/profilelogo.jpg" width="100%" />
+<!--<img alt="Muhamad Dzakwan Alfaris | Student at PNM" src="./img/profilelogo.jpg" width="100%" /> -->
 
 </picture>
 
